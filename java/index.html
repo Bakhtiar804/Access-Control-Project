@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+ <script>
+        let role = prompt("Enter your designation(Admin/Manager/Employee/Intern):").toLowerCase();
+        let experience = parseFloat(prompt("Enter your years of experience:"));
+        let department = prompt("Enter your department (IT/HR/Others):").toLowerCase();
+
+    
+        if (role === "admin") {
+            console.log("Access Granted");
+        } else if (role === "manager" && experience >= 2 ) {
+            console.log("Access Granted");
+        } else if (role === "employee" && experience > 3 && (department === "it" || department === "hr")) {
+            console.log("Access Granted");
+        } else {
+            console.log("Access Denied");
+             alert("Access Denied! Not Responding");
+            
+        }
+    </script>
+<body>
+    <h1>Hello,</h1>
+    <center><h2>Welcome To The Access Control Project </h2></center>
+    <center> <h3>If this page respond, you will be access granted </h3></center>
+</body>
+</html>
